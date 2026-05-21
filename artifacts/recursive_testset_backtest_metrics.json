@@ -1,0 +1,15 @@
+{
+  "test_start_date": "1997-04-30",
+  "test_end_date": "2024-10-31",
+  "months": 331,
+  "metrics": {
+    "MSE": 2678.5339700466147,
+    "RMSE": 51.754555065681075,
+    "MAE": 32.906734937471604,
+    "R2": 0.08548561160496537,
+    "MAPE": 217.1307775608609,
+    "Correlation": 0.6673270564011945
+  },
+  "csv": "artifacts\\recursive_testset_backtest.csv",
+  "plot": "artifacts\\recursive_testset_backtest.png"
+}

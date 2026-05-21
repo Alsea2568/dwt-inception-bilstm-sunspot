@@ -1,0 +1,13 @@
+{
+  "checkpoint": "artifacts\\notebook_wavelet_pipeline_400ep.pt",
+  "mode": "test",
+  "count": 331,
+  "metrics": {
+    "MSE": 5.536627327150689,
+    "RMSE": 2.353003894418938,
+    "MAE": 1.8195068072037752,
+    "R2": 0.9981096654324783,
+    "MAPE": 6.811361385233608,
+    "Correlation": 0.9990576998743383
+  }
+}
